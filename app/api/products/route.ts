@@ -55,7 +55,8 @@ export async function POST(req : NextRequest){
             where : {
                 sku : productCreationRequest.sku
             }
-        })
+        }
+    )
 
         if(exisitingProduct != null){
             return NextResponse.json(
